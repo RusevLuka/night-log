@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night_background">#0B1021</color>
+    <color name="night_surface">#141B34</color>
+    <color name="night_accent">#9BB1FF</color>
+</resources>
