@@ -3,6 +3,9 @@ package com.rusevluka.nightlog.ui.theme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+
+private val ColorOutlineSubtle = Color(0xFF253159)
 
 private val NightColorScheme = darkColorScheme(
     primary = StarlightPeriwinkle,
@@ -35,8 +38,6 @@ private val NightColorScheme = darkColorScheme(
     errorContainer = SoftRoseContainer,
     onErrorContainer = SoftRose
 )
-
-private val ColorOutlineSubtle = androidx.compose.ui.graphics.Color(0xFF253159)
 
 @Composable
 fun NightLogTheme(
